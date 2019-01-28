@@ -1,0 +1,13 @@
+- January 11th 2019 (15 min)
+
+    * We discussed the technologies that each team member was comfortable with.
+    * Decided to go with the MEAN STACK as most are comfortable with it
+
+- January 21st 2019 (15 min)
+    * Made sure everyone had their environment setup
+    
+- January 29th 2019 (15 min)
+    * make sure all requirement for sprint 1 are done
+
+    
+
