@@ -16,8 +16,7 @@
 * Refactor requirements mentioned by the TA
 * Discuss User stories so as they are more complete and assignable for subtasks
 ### To do's:
-[ ] Make sure user stories are more descriptive so that it is easier to assign tasks
-[x] Assign someone to every task
+[] Make sure user stories are more descriptive so that it is easier to assign tasks
 
 
 
