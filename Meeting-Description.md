@@ -9,5 +9,18 @@
 - January 29th 2019 (15 min)
     * make sure all requirement for sprint 1 are done
 
+- February 1st 2019 (30 min)
+    * missing users: no one 
+    * Refactor requirements mentioned by the TA
+    * Discuss User stories so as they are more complete and assignable for subtasks
+
+
+
+
+
+
+
+
+
     
 
