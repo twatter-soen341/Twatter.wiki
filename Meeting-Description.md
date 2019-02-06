@@ -32,7 +32,7 @@ Conclusion:
 * team has to refactor the readme file, wiki file and the issues on gitHub
 
 ### To do's:
-[] Make sure user stories are more descriptive so that it is easier to assign tasks
+- [] Make sure user stories are more descriptive so that it is easier to assign tasks
 
 
 
