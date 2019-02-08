@@ -12,25 +12,26 @@
 
 ### Joanna
 7) schedule tweets (post in 2 hours, post at 9pm)
+8) Pin important tweets to the top of profile page
 
 ### Alexandria (Sandy)
-8) Have groups, limit access of a post. ie. "group1" can only see your posts.
-9) mini games?
+9) Have groups, limit access of a post. ie. "group1" can only see your posts.
+10) mini games?
 
 ### Paul
-10) If we implement temporary twats, we can also implement temporary direct messages.
-11) Twat of the day. We can have "likes" and "dislikes" then sort by controversial. 
+11) If we implement temporary twats, we can also implement temporary direct messages.
+12) Twat of the day. We can have "likes" and "dislikes" then sort by controversial. 
 
 ### Narra
-11) Twat of the day. We can have "likes" and "dislikes" then sort by controversial.
-12) Night Mode (dark theme after 9pm, but can revert to regular theme)
-13) Edit tweet after it has been posted
+12) Twat of the day. We can have "likes" and "dislikes" then sort by controversial.
+13) Night Mode (dark theme after 9pm, but can revert to regular theme)
+14) Edit tweet after it has been posted
 
 ### Viveka
-12) A feature to also accept voice 'rants'. (We would need to be careful with the size)
-13) Implement a discussion 'subject' (like reddit) or like twitter threads. Entire 'discussions' can be retwated or liked.
+15) A feature to also accept voice 'rants'. (We would need to be careful with the size)
+16) Implement a discussion 'subject' (like reddit) or like twitter threads. Entire 'discussions' can be retwated or liked.
 
 ### Abhijit
-14) A feature to share music that would link to all platforms.
-15) Old school text editor for writing tweets. Similar to MS Word tools (Bold, underline, font, etc).
-16) Front page with all the 'hottest' (most up-voted) twats. 
+17) A feature to share music that would link to all platforms.
+18) Old school text editor for writing tweets. Similar to MS Word tools (Bold, underline, font, etc).
+19) Front page with all the 'hottest' (most up-voted) twats. 
