@@ -1,6 +1,7 @@
 Meeting --Voice conference on discord<br/>
 Start time: 22:07 <br/>
 End time: 22:57 <br/>
+Participants: Joanna Lin, Viveka Anban
 ***
 
 ### _**Design UI for Profile (User Story: #39) #57**_
