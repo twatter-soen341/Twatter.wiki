@@ -47,4 +47,3 @@ Core features **Like** and **Follow** will have a new 3rd User Story.
 2. Extra feature **Photos**
 3. Completion of **Settings* - Update user info
 4. More improvements for current features.
-5. Korean BQQ _(Date TBD)_
